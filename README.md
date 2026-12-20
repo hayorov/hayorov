@@ -1,13 +1,14 @@
-👋 Salut and welcome!
+# Hi, I'm Alex 👋
 
-Alex Khaerov (he/him/his), a seasoned professional with more than ten years of experience in technical leadership and designing large-scale distributed systems. I lead the development of our cloud infrastructure and global network backbones, focusing on both people and technology. 🌍💻
+I lead cloud and AI infrastructure engineering at Prudential plc across Asia and Africa: multi-cloud foundations on Azure and GCP, AI platforms, the internal developer platform, and the teams behind them. I still write code, mostly Go, Python and Terraform.
 
-_Responsible for designing and implementing large and mid-scale distributed systems in virtualization, cloud supply channel distribution (marketplace), and financial institutions with a focus on cloud, automation, and maintainability. Ex-Parallels, Ex-Ingram Micro, Ex-Chainstack._
+**Open source**
+- [helm-gcs](https://github.com/hayorov/helm-gcs): manage Helm repositories on Google Cloud Storage, privately. Helm 4 compatible.
+- [terraform-init-booster](https://github.com/hayorov/terraform-init-booster): faster Terraform module downloads for large blueprints.
 
-- My Twitter: [@hayorov](https://tritter.com/hayorov)
-- [helm-gcs](https://github.com/hayorov/helm-gcs) - Manage Helm 3 repositories on Google Cloud Storage  **privately**
-- Public talks: [here](https://hayorov.me/about)
-- Blog at Medium: [akhaerov.medium.com/](https://akhaerov.medium.com/about)
-- Other ways to contact me: [hayorov.me](https://hayorov.me)
+**Elsewhere**
+- Talks: [hayorov.me/talks](https://hayorov.me/talks)
+- Writing: [hayorov.me/posts](https://hayorov.me/posts)
+- X [@hayorov](https://x.com/hayorov) · [ORCID](https://orcid.org/0009-0002-0142-5388)
 
-I hope you will find something useful here...
+Before Prudential: Parallels, Ingram Micro Cloud (CloudBlue), Chainstack. Executive MBA (Quantic, 2026). Patents granted in the US and Europe.
