@@ -12,3 +12,5 @@ I lead cloud and AI infrastructure engineering at Prudential plc across Asia and
 - X [@hayorov](https://x.com/hayorov) · [ORCID](https://orcid.org/0009-0002-0142-5388)
 
 Before Prudential: Parallels, Ingram Micro Cloud (CloudBlue), Chainstack. Executive MBA (Quantic, 2026). Patents granted in the US and Europe.
+
+Views are my own and don't represent my employer.
